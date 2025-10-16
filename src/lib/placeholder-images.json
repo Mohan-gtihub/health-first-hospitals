@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-team",
+      "description": "A diverse and professional medical team smiling in a bright hospital hallway.",
+      "imageUrl": "https://picsum.photos/seed/hero-team/1400/800",
+      "imageHint": "medical team"
+    },
+    {
+      "id": "why-choose-us-equipment",
+      "description": "A modern, state-of-the-art medical scanner in a clean laboratory.",
+      "imageUrl": "https://picsum.photos/seed/equipment/600/600",
+      "imageHint": "clinic equipment"
+    },
+    {
+      "id": "doctor-1-portrait",
+      "description": "Portrait of Dr. Evelyn Reed, a friendly female cardiologist.",
+      "imageUrl": "https://picsum.photos/seed/doc1/400/400",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "doctor-2-portrait",
+      "description": "Portrait of Dr. Marcus Chen, a confident male orthopaedic surgeon.",
+      "imageUrl": "https://picsum.photos/seed/doc2/400/400",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "doctor-3-portrait",
+      "description": "Portrait of Dr. Sofia Patel, a warm female gynaecologist.",
+      "imageUrl": "https://picsum.photos/seed/doc3/400/400",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "blog-1-health",
+      "description": "A colorful arrangement of healthy foods like fruits and vegetables.",
+      "imageUrl": "https://picsum.photos/seed/blog1/600/400",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "blog-2-reports",
+      "description": "A person reviewing a medical document with a stethoscope nearby.",
+      "imageUrl": "https://picsum.photos/seed/blog2/600/400",
+      "imageHint": "medical document"
+    },
+    {
+      "id": "blog-3-checkups",
+      "description": "A doctor consulting with a patient in a friendly and professional manner.",
+      "imageUrl": "https://picsum.photos/seed/blog3/600/400",
+      "imageHint": "doctor patient"
+    }
+  ]
 }
